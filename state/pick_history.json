@@ -4015,7 +4015,8 @@
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "0-0"
     },
     {
       "date": "2026-11-28",
@@ -4427,6 +4428,10 @@
       "balance_delta": -10.0
     },
     "2026-11-27": {
+      "result": "loss",
+      "balance_delta": -10.0
+    },
+    "2026-11-28": {
       "result": "loss",
       "balance_delta": -10.0
     }
