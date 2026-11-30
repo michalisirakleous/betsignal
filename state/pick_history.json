@@ -4083,7 +4083,8 @@
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "win",
+      "final_score": "3-0"
     },
     {
       "date": "2026-11-29",
@@ -4099,7 +4100,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "1-1"
     },
     {
       "date": "2026-11-29",
@@ -4115,7 +4117,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "4-1"
     },
     {
       "date": "2026-11-29",
@@ -4130,6 +4133,55 @@
       "edge": 29.9,
       "data_quality": 3,
       "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": "loss",
+      "final_score": "1-3"
+    },
+    {
+      "date": "2026-11-30",
+      "day_group_id": "2026-11-30",
+      "source": "fd",
+      "fixture_id": 564763,
+      "market_key": "under25",
+      "match": "RCD Espanyol de Barcelona - Getafe CF",
+      "pick": "Under 2.5 goals",
+      "odds": 1.64,
+      "model_prob_raw": 0.7559999999999999,
+      "edge": 15.6,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-11-30",
+      "day_group_id": "2026-11-30",
+      "source": "fd",
+      "fixture_id": 558510,
+      "market_key": "under25",
+      "match": "Cagliari Calcio - AC Milan",
+      "pick": "Under 2.5 goals",
+      "odds": 2.1,
+      "model_prob_raw": 0.634,
+      "edge": 15.6,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-11-30",
+      "day_group_id": "2026-11-30",
+      "source": "fd",
+      "fixture_id": 567359,
+      "market_key": "under25",
+      "match": "Casa Pia AC - Sporting Clube de Braga",
+      "pick": "Under 2.5 goals",
+      "odds": 1.95,
+      "model_prob_raw": 0.632,
+      "edge": 12.5,
+      "data_quality": 3,
+      "h2h_agrees": null,
       "bookmaker_consensus": true,
       "result": null
     }
@@ -4432,6 +4484,10 @@
       "balance_delta": -10.0
     },
     "2026-11-28": {
+      "result": "loss",
+      "balance_delta": -10.0
+    },
+    "2026-11-29": {
       "result": "loss",
       "balance_delta": -10.0
     }
