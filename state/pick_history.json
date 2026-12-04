@@ -4270,6 +4270,71 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
+      "result": "win",
+      "final_score": "1-1"
+    },
+    {
+      "date": "2026-12-04",
+      "day_group_id": "2026-12-04",
+      "source": "fd",
+      "fixture_id": 558502,
+      "market_key": "over25",
+      "match": "Bologna FC 1909 - AS Roma",
+      "pick": "Over 2.5 goals",
+      "odds": 1.93,
+      "model_prob_raw": 0.772,
+      "edge": 24.8,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-04",
+      "day_group_id": "2026-12-04",
+      "source": "fd",
+      "fixture_id": 559609,
+      "market_key": "over25",
+      "match": "Toulouse FC - Paris Saint-Germain FC",
+      "pick": "Over 2.5 goals",
+      "odds": 1.41,
+      "model_prob_raw": 0.7509999999999999,
+      "edge": 7.4,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-04",
+      "day_group_id": "2026-12-04",
+      "source": "fd",
+      "fixture_id": 561979,
+      "market_key": "home",
+      "match": "Sheffield United FC - West Ham United FC",
+      "pick": "Sheffield United FC \u03bd\u03af\u03ba\u03b7",
+      "odds": 3.2,
+      "model_prob_raw": 0.74,
+      "edge": 42.5,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-04",
+      "day_group_id": "2026-12-04",
+      "source": "fd",
+      "fixture_id": 564770,
+      "market_key": "away",
+      "match": "Deportivo Alav\u00e9s - RCD Espanyol de Barcelona",
+      "pick": "RCD Espanyol de Barcelona \u03bd\u03af\u03ba\u03b7",
+      "odds": 4.4,
+      "model_prob_raw": 0.406,
+      "edge": 17.8,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
       "result": null
     }
   ],
@@ -4587,6 +4652,11 @@
       "result": "win",
       "combined_odds": 11.6,
       "balance_delta": 105.99
+    },
+    "2026-12-03": {
+      "result": "win",
+      "combined_odds": 2.0,
+      "balance_delta": 10.0
     }
   }
 }

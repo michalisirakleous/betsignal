@@ -1,8 +1,14 @@
 {
   "month": "2026-12",
-  "calls": 5,
+  "calls": 18,
   "sport_keys_no_double_chance": [
     "soccer_epl",
-    "soccer_spain_la_liga"
+    "soccer_spain_la_liga",
+    "soccer_italy_serie_a",
+    "soccer_germany_bundesliga",
+    "soccer_france_ligue_one",
+    "soccer_efl_champ",
+    "soccer_portugal_primeira_liga",
+    "soccer_netherlands_eredivisie"
   ]
 }
