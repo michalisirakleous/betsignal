@@ -4423,7 +4423,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "win",
+      "final_score": "0-0"
     },
     {
       "date": "2026-12-06",
@@ -4439,7 +4440,8 @@
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "2-2"
     },
     {
       "date": "2026-12-06",
@@ -4455,7 +4457,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "1-0"
     },
     {
       "date": "2026-12-06",
@@ -4470,6 +4473,55 @@
       "edge": 19.3,
       "data_quality": 3,
       "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": "win",
+      "final_score": "4-0"
+    },
+    {
+      "date": "2026-12-07",
+      "day_group_id": "2026-12-07",
+      "source": "fd",
+      "fixture_id": 558503,
+      "market_key": "over25",
+      "match": "ACF Fiorentina - Cagliari Calcio",
+      "pick": "Over 2.5 goals",
+      "odds": 1.89,
+      "model_prob_raw": 0.6759999999999999,
+      "edge": 13.9,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-07",
+      "day_group_id": "2026-12-07",
+      "source": "fd",
+      "fixture_id": 564769,
+      "market_key": "under25",
+      "match": "Sevilla FC - M\u00e1laga CF",
+      "pick": "Under 2.5 goals",
+      "odds": 2.19,
+      "model_prob_raw": 0.645,
+      "edge": 19.4,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-07",
+      "day_group_id": "2026-12-07",
+      "source": "fd",
+      "fixture_id": 567367,
+      "market_key": "away",
+      "match": "FC Alverca - Moreirense FC",
+      "pick": "Moreirense FC \u03bd\u03af\u03ba\u03b7",
+      "odds": 4.8,
+      "model_prob_raw": 0.36,
+      "edge": 14.0,
+      "data_quality": 3,
+      "h2h_agrees": false,
       "bookmaker_consensus": true,
       "result": null
     }
@@ -4799,6 +4851,10 @@
       "balance_delta": -10.0
     },
     "2026-12-05": {
+      "result": "loss",
+      "balance_delta": -10.0
+    },
+    "2026-12-06": {
       "result": "loss",
       "balance_delta": -10.0
     }
