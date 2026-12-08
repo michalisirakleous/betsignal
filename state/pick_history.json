@@ -4491,7 +4491,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "win",
+      "final_score": "3-1"
     },
     {
       "date": "2026-12-07",
@@ -4507,7 +4508,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "6-1"
     },
     {
       "date": "2026-12-07",
@@ -4520,6 +4522,71 @@
       "odds": 4.8,
       "model_prob_raw": 0.36,
       "edge": 14.0,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": "loss",
+      "final_score": "4-2"
+    },
+    {
+      "date": "2026-12-08",
+      "day_group_id": "2026-12-08",
+      "source": "fd",
+      "fixture_id": 561991,
+      "market_key": "home",
+      "match": "West Bromwich Albion FC - Cardiff City FC",
+      "pick": "West Bromwich Albion FC \u03bd\u03af\u03ba\u03b7",
+      "odds": 1.59,
+      "model_prob_raw": 0.775,
+      "edge": 16.1,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-08",
+      "day_group_id": "2026-12-08",
+      "source": "fd",
+      "fixture_id": 561996,
+      "market_key": "home",
+      "match": "Birmingham City FC - Watford FC",
+      "pick": "Birmingham City FC \u03bd\u03af\u03ba\u03b7",
+      "odds": 1.48,
+      "model_prob_raw": 0.767,
+      "edge": 9.5,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-08",
+      "day_group_id": "2026-12-08",
+      "source": "fd",
+      "fixture_id": 561994,
+      "market_key": "over25",
+      "match": "Swansea City AFC - Bolton Wanderers FC",
+      "pick": "Over 2.5 goals",
+      "odds": 1.68,
+      "model_prob_raw": 0.737,
+      "edge": 15.9,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-08",
+      "day_group_id": "2026-12-08",
+      "source": "fd",
+      "fixture_id": 575416,
+      "market_key": "away",
+      "match": "Aston Villa FC - Paris Saint-Germain FC",
+      "pick": "Paris Saint-Germain FC \u03bd\u03af\u03ba\u03b7",
+      "odds": 2.01,
+      "model_prob_raw": 0.698,
+      "edge": 20.7,
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
@@ -4855,6 +4922,10 @@
       "balance_delta": -10.0
     },
     "2026-12-06": {
+      "result": "loss",
+      "balance_delta": -10.0
+    },
+    "2026-12-07": {
       "result": "loss",
       "balance_delta": -10.0
     }
