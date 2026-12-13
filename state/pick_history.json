@@ -4678,7 +4678,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "win",
+      "final_score": "0-0"
     },
     {
       "date": "2026-12-12",
@@ -4694,7 +4695,8 @@
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "1-1"
     },
     {
       "date": "2026-12-12",
@@ -4710,7 +4712,8 @@
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "0-1"
     },
     {
       "date": "2026-12-12",
@@ -4726,7 +4729,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "win",
+      "final_score": "1-0"
     }
   ],
   "calibration_factor": 0.8,
@@ -5070,6 +5074,10 @@
       "balance_delta": -10.0
     },
     "2026-12-11": {
+      "result": "loss",
+      "balance_delta": -10.0
+    },
+    "2026-12-12": {
       "result": "loss",
       "balance_delta": -10.0
     }
