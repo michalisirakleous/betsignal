@@ -4746,7 +4746,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "win",
+      "final_score": "2-6"
     },
     {
       "date": "2026-12-18",
@@ -4759,6 +4760,71 @@
       "odds": 2.22,
       "model_prob_raw": 0.633,
       "edge": 18.2,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": "win",
+      "final_score": "2-0"
+    },
+    {
+      "date": "2026-12-19",
+      "day_group_id": "2026-12-19",
+      "source": "fd",
+      "fixture_id": 567391,
+      "market_key": "under25",
+      "match": "FC Arouca - Casa Pia AC",
+      "pick": "Under 2.5 goals",
+      "odds": 1.85,
+      "model_prob_raw": 0.81,
+      "edge": 27.0,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-19",
+      "day_group_id": "2026-12-19",
+      "source": "fd",
+      "fixture_id": 562013,
+      "market_key": "under25",
+      "match": "Middlesbrough FC - Portsmouth FC",
+      "pick": "Under 2.5 goals",
+      "odds": 2.14,
+      "model_prob_raw": 0.7829999999999999,
+      "edge": 32.4,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-19",
+      "day_group_id": "2026-12-19",
+      "source": "fd",
+      "fixture_id": 560698,
+      "market_key": "home",
+      "match": "AFC Bournemouth - Coventry City FC",
+      "pick": "AFC Bournemouth \u03bd\u03af\u03ba\u03b7",
+      "odds": 1.46,
+      "model_prob_raw": 0.775,
+      "edge": 9.6,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-19",
+      "day_group_id": "2026-12-19",
+      "source": "fd",
+      "fixture_id": 558481,
+      "market_key": "home",
+      "match": "AS Roma - Juventus FC",
+      "pick": "AS Roma \u03bd\u03af\u03ba\u03b7",
+      "odds": 2.2,
+      "model_prob_raw": 0.764,
+      "edge": 31.1,
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
@@ -5112,6 +5178,11 @@
     "2026-12-12": {
       "result": "loss",
       "balance_delta": -10.0
+    },
+    "2026-12-18": {
+      "result": "win",
+      "combined_odds": 3.09,
+      "balance_delta": 20.86
     }
   }
 }
