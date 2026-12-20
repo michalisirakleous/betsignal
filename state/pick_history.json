@@ -4780,7 +4780,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "win",
+      "final_score": "1-1"
     },
     {
       "date": "2026-12-19",
@@ -4796,7 +4797,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "win",
+      "final_score": "1-0"
     },
     {
       "date": "2026-12-19",
@@ -4812,7 +4814,8 @@
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "1-1"
     },
     {
       "date": "2026-12-19",
@@ -4825,6 +4828,71 @@
       "odds": 2.2,
       "model_prob_raw": 0.764,
       "edge": 31.1,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": "loss",
+      "final_score": "0-3"
+    },
+    {
+      "date": "2026-12-20",
+      "day_group_id": "2026-12-20",
+      "source": "fd",
+      "fixture_id": 560693,
+      "market_key": "home",
+      "match": "Brighton & Hove Albion FC - Ipswich Town FC",
+      "pick": "Brighton & Hove Albion FC \u03bd\u03af\u03ba\u03b7",
+      "odds": 1.35,
+      "model_prob_raw": 0.7879999999999999,
+      "edge": 4.6,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-20",
+      "day_group_id": "2026-12-20",
+      "source": "fd",
+      "fixture_id": 558796,
+      "market_key": "over25",
+      "match": "Go Ahead Eagles - AFC Ajax",
+      "pick": "Over 2.5 goals",
+      "odds": 1.32,
+      "model_prob_raw": 0.7659999999999999,
+      "edge": 5.4,
+      "data_quality": 3,
+      "h2h_agrees": null,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-20",
+      "day_group_id": "2026-12-20",
+      "source": "fd",
+      "fixture_id": 558485,
+      "market_key": "home",
+      "match": "Genoa CFC - Udinese Calcio",
+      "pick": "Genoa CFC \u03bd\u03af\u03ba\u03b7",
+      "odds": 2.32,
+      "model_prob_raw": 0.7240000000000001,
+      "edge": 29.6,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-20",
+      "day_group_id": "2026-12-20",
+      "source": "fd",
+      "fixture_id": 558487,
+      "market_key": "home",
+      "match": "Torino FC - Cagliari Calcio",
+      "pick": "Torino FC \u03bd\u03af\u03ba\u03b7",
+      "odds": 2.16,
+      "model_prob_raw": 0.723,
+      "edge": 26.9,
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
@@ -5183,6 +5251,10 @@
       "result": "win",
       "combined_odds": 3.09,
       "balance_delta": 20.86
+    },
+    "2026-12-19": {
+      "result": "loss",
+      "balance_delta": -10.0
     }
   }
 }
