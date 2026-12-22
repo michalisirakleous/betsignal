@@ -4916,7 +4916,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "0-2"
     },
     {
       "date": "2026-12-21",
@@ -4932,7 +4933,8 @@
       "data_quality": 3,
       "h2h_agrees": null,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "2-1"
     },
     {
       "date": "2026-12-21",
@@ -4945,6 +4947,23 @@
       "odds": 11.0,
       "model_prob_raw": 0.226,
       "edge": 11.8,
+      "data_quality": 3,
+      "h2h_agrees": false,
+      "bookmaker_consensus": true,
+      "result": "loss",
+      "final_score": "3-4"
+    },
+    {
+      "date": "2026-12-22",
+      "day_group_id": "2026-12-22",
+      "source": "fd",
+      "fixture_id": 567384,
+      "market_key": "away",
+      "match": "Sporting Clube de Braga - Acad\u00e9mico de Viseu FC",
+      "pick": "Acad\u00e9mico de Viseu FC \u03bd\u03af\u03ba\u03b7",
+      "odds": 7.4,
+      "model_prob_raw": 0.35700000000000004,
+      "edge": 21.9,
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
@@ -5309,6 +5328,10 @@
       "balance_delta": -10.0
     },
     "2026-12-20": {
+      "result": "loss",
+      "balance_delta": -10.0
+    },
+    "2026-12-21": {
       "result": "loss",
       "balance_delta": -10.0
     }
