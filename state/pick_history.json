@@ -4967,7 +4967,8 @@
       "data_quality": 3,
       "h2h_agrees": false,
       "bookmaker_consensus": true,
-      "result": null
+      "result": "loss",
+      "final_score": "3-2"
     }
   ],
   "calibration_factor": 0.8,
@@ -5332,6 +5333,10 @@
       "balance_delta": -10.0
     },
     "2026-12-21": {
+      "result": "loss",
+      "balance_delta": -10.0
+    },
+    "2026-12-22": {
       "result": "loss",
       "balance_delta": -10.0
     }
